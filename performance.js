@@ -13,6 +13,7 @@ const fibonacci = (() => {
   
   return fib;
 })();
+// fix the above code to use iterative approach for better performance
 
 // Iterative approach for even better performance
 const fibonacciIterative = (n) => {
